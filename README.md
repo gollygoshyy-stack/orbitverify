@@ -45,8 +45,8 @@ queries `https://horizon-testnet.stellar.org/accounts/<pay_to>`.
 ## Honest status
 - ✅ Working: StrKey/CRC16, email, IBAN, domain MX/SPF/DMARC (opt-in, DNS-over-HTTPS), policy gate, receipt chain, x402 challenge parser, HTTP endpoint, anchor dry-run (`src/anchor.py`, refuses non-testnet), 21 tests, offline demo + demo cases.
 - 🔶 Mocked in demo only: the Horizon response (fixture), so judges need no network. Live lookup code is real and used when no fetcher is injected.
-- ⏳ Remaining before deadline: public repo, DoraHacks submission, and the optional testnet receipt anchor (HAL approved testnet-only disposable key 2026-12-18; anchor not yet submitted — no tx hash claimed).
-- Stellar evidence: live testnet account verification via Horizon (read-only), transcript below. Transaction hashes / contract IDs: _none claimed yet._
+- ⏳ Remaining before deadline: DoraHacks submission (public repo is live; testnet receipt anchor submitted 2026-12-18, see ANCHOR.md).
+- Stellar evidence: live testnet account verification via Horizon (read-only), transcript below, plus a testnet receipt-anchor transaction: hash `1fe14ba29e947efeab35ebc7a3ada17b7f6b88ae78a158e5e5226284e21b0a73`, ledger 6317732 — https://horizon-testnet.stellar.org/transactions/1fe14ba29e947efeab35ebc7a3ada17b7f6b88ae78a158e5e5226284e21b0a73 (manage_data `orbitverify` = demo receipt hash; disposable Friendbot-funded testnet account, no real funds).
 
 ## Live Horizon testnet transcript (2026-12-18, read-only)
 ```

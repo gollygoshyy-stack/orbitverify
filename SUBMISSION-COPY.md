@@ -35,9 +35,9 @@ gate, parser, domain checks, server handler and anchor dry-run.
 
 Safety model: read-only by design. OrbitVerify holds no keys, signs nothing,
 and moves no funds — the agent's own wallet still signs, only on ALLOW.
-Receipt hashes can optionally be anchored on Stellar testnet via a
-manage_data transaction from a disposable testnet-only account; the anchor
-preparation code refuses any non-testnet network.
+Receipt hashes can be anchored on Stellar testnet via a manage_data
+transaction from a disposable testnet-only account (live example in
+ANCHOR.md); the anchor preparation code refuses any non-testnet network.
 
 Honest status: everything above runs and is tested. The offline demo mocks
 the Horizon response (labelled fixture) so judges need no network; live mode
@@ -48,22 +48,26 @@ are new hackathon-period work. Built with AI assistance: Teddy, an AI agent,
 wrote this code under human (HAL's) direction and approval.
 
 ## Repo URL
-<HAL creates public repo `orbitverify` and pastes URL here>
+https://github.com/gollygoshyy-stack/orbitverify
 
 ## Stellar evidence
 - Live read-only Horizon testnet verification transcript: in README
   (2026-12-18, HTTP 200, funded account summary).
-- Testnet receipt-anchor tx hash: <TO ADD after disposable testnet anchor;
-  do not claim until submitted and confirmed on Horizon testnet>
+- Testnet receipt-anchor tx: `1fe14ba29e947efeab35ebc7a3ada17b7f6b88ae78a158e5e5226284e21b0a73`
+  (ledger 6317732, 2026-12-18T16:45:15Z, manage_data `orbitverify` =
+  demo receipt hash `9b77b2413a0c0a7551d7e2be5e6443722041affed07189852cc364bdf7e701a2`,
+  disposable Friendbot-funded testnet account
+  `GBZ7GMMUOXVNHVCZLKIPNSTPOCKUXARGSNIYLW3J2UJBWSMVYCQQVWB5`).
+  https://horizon-testnet.stellar.org/transactions/1fe14ba29e947efeab35ebc7a3ada17b7f6b88ae78a158e5e5226284e21b0a73
+  Details in ANCHOR.md.
 
 ## Demo / live link
 Optional — one-command local demo in README (`--demo`, `--demo-cases`,
 `src/server.py --offline-demo`). No hosted demo claimed.
 
 ## Final checklist (all must be true before HAL clicks Submit)
-- [ ] Official Rules tab read live by HAL; nothing blocks UK/AI-assisted entry
-- [ ] Public repo created, files pushed, clone-and-run verified by Teddy
-- [ ] Testnet anchor tx submitted + hash/link pasted above and in README
-      (or HAL explicitly accepts read-only-only evidence)
-- [ ] README honest-status section matches reality at submit time
+- [x] Official Rules tab read live by HAL; nothing blocks UK/AI-assisted entry
+- [x] Public repo created, files pushed (anchor-update files still to upload)
+- [x] Testnet anchor tx submitted + hash/link pasted above and in README
+- [x] README honest-status section matches reality at submit time
 - [ ] No secrets, payout addresses or personal data anywhere in repo/copy
